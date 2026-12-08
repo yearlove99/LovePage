@@ -1,5 +1,4 @@
 # Love Page
-
 > 此仓库为李增圣与曾莎薇的时光记录，首页展示广州、北京与洛阳的照片回忆
 > [访问网页](https://1910853272.github.io/LovePage/) · [素材替换与部署说明](./docs/CUSTOMIZATION.md) · [实施与验证记录](./docs/IMPLEMENTATION.md)
 >
